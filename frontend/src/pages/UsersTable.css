@@ -1,0 +1,215 @@
+.table-container {
+  width: 95%;
+  max-width: 1400px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #1e1e2f;
+  border-radius: 12px;
+  box-shadow: 
+    0 0 15px rgba(0, 0, 0, 0.6),
+    0 0 0 1px rgba(0, 221, 255, 0.1); /* Double ombre + bordure subtile */
+  font-family: 'Segoe UI', sans-serif;
+  color: #f0f0f0;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: visible;
+}
+
+.table-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #00ddff, #2978d9);
+  opacity: 0.7;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(0, 221, 255, 0.2);
+}
+
+.header-container h2 {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin: 0;
+  text-shadow: 0 0 10px rgba(0, 221, 255, 0.3);
+}
+
+.header-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.header-buttons .btn-add,
+.header-buttons .btn-invite {
+  background: linear-gradient(135deg, #2978d9, #00a8ff);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header-buttons .btn-add:hover,
+.header-buttons .btn-invite:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(135deg, #1c5fb8, #0088cc);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #2b2b3d;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+thead {
+  background: linear-gradient(to right, #373757, #2a2a42);
+  color: #ffffff;
+  text-align: left;
+}
+
+thead th {
+  padding: 14px 12px;
+  font-weight: 600;
+  position: relative;
+}
+
+thead th::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 12px;
+  right: 12px;
+  height: 2px;
+  background: linear-gradient(90deg, #00ddff, transparent);
+}
+
+tbody td {
+  padding: 14px 12px;
+  border-bottom: 1px solid rgba(68, 68, 90, 0.5);
+  color: #e0e0e0;
+  transition: background-color 0.2s ease;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background-color: rgba(0, 221, 255, 0.05);
+}
+
+tbody tr:hover td {
+  color: #ffffff;
+}
+
+.actions-cell .btn-edit {
+  background: linear-gradient(135deg, #2980b9, #2c9cdb);
+  color: white;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+  transition: all 0.25s ease;
+}
+
+.actions-cell .btn-edit:hover {
+  background: linear-gradient(135deg, #216a9c, #1e8bc3);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+}
+
+.actions-cell .btn-delete {
+  background: linear-gradient(135deg, #c0392b, #e74c3c);
+  color: white;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+  transition: all 0.25s ease;
+}
+
+.actions-cell .btn-delete:hover {
+  background: linear-gradient(135deg, #992d22, #c0392b);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+}
+
+
+/* Animation au survol */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.actions-cell button:hover {
+  animation: pulse 0.5s ease;
+}
+
+/* Effet de clic */
+.actions-cell button:active {
+  transform: translateY(0) scale(0.98);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* Animation au survol */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.actions-cell button:hover {
+  animation: pulse 0.5s ease;
+}
+
+
+.error-message {
+  color: #ff6b6b;
+  text-align: center;
+  font-weight: bold;
+  margin: 20px 0;
+  padding: 10px;
+  background-color: rgba(255, 107, 107, 0.1);
+  border-radius: 6px;
+  border-left: 3px solid #ff6b6b;
+}
+
+
+
+/* Animation pour les lignes du tableau */
+@keyframes fadeInRow {
+  from { opacity: 0; transform: translateX(-10px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+tbody tr {
+  animation: fadeInRow 0.3s ease forwards;
+}

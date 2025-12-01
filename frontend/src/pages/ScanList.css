@@ -1,0 +1,121 @@
+.scan-list {
+  padding: 20px;
+  color: #fff;
+  background-color: #14142b;
+}
+
+.scan-list h2 {
+  margin-bottom: 15px;
+}
+
+.scan-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1e1e3f;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.scan-table th, .scan-table td {
+  padding: 12px;
+  border-bottom: 1px solid #333;
+  text-align: center;
+}
+
+.scan-table th {
+  background-color: #2c2c54;
+  color: #00d9ff;
+}
+
+.scan-table tr:hover {
+  background-color: #2c2c54;
+}
+
+button {
+  margin: 0 5px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.details{
+  background-color: #00c6ff;
+  color: white;
+}
+.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+.add-scan-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 10px 16px;
+  background:linear-gradient(to right, #00c6ff, #0072ff);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-scan-btn:hover {
+  background-color: linear-gradient(to right, #00a9d4, #005dc0);
+}
+
+.plan-scan-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 10px 16px;
+  background:linear-gradient(to right, #00c6ff, #0072ff);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.plan-scan-btn:hover {
+  background-color: linear-gradient(to right, #00a9d4, #005dc0);
+}
+
+.schedule-form {
+  margin: 20px 0;
+  padding: 20px;
+  background-color: #1e1e3f;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 217, 255, 0.2);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.scan-list h3 {
+  margin-top: 40px;
+  margin-bottom: 12px;
+  color: #fff;
+  font-size: 18px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.scan-list h3::before {
+  content: '🕒';
+  font-size: 20px;
+}

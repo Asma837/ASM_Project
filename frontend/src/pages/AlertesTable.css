@@ -1,0 +1,66 @@
+.alertes-container {
+  padding: 2rem;
+  background-color: #1e1e2f;
+  color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  max-width: 1100px;
+  margin: 3rem auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.alertes-container h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #00ddff;
+}
+
+.alertes-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #2a2a3b;
+}
+
+.alertes-table thead {
+  background-color: #3b3b4f;
+}
+
+.alertes-table th,
+.alertes-table td {
+  padding: 14px 18px;
+  border: 1px solid #444;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.alertes-table th {
+  color: #00ddff;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.alertes-table td {
+  color: #f1f1f1;
+  word-break: break-word;
+  vertical-align: top;
+}
+
+.alertes-table tr:nth-child(even) {
+  background-color: #262635;
+}
+
+.alertes-table tr:hover {
+  background-color: #33334a;
+  transition: background-color 0.2s ease;
+}
+
+.alertes-empty {
+  text-align: center;
+  padding: 1rem;
+  font-style: italic;
+  color: #bbb;
+  font-size: 1rem;
+}

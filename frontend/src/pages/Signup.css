@@ -1,0 +1,101 @@
+/* Style général */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at center, #0e1e2e, #070d13);
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+/* Conteneur du formulaire */
+.signup-container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  background: rgba(9, 40, 82, 0.85);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+}
+
+.signup-container:hover {
+  transform: scale(1.02);
+}
+
+/* Titre */
+.signup-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+/* Formulaire */
+.signup-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.signup-container label {
+  margin-top: 12px;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #ffffff;
+  text-align: left;
+}
+
+/* Champs de saisie */
+.signup-container input[type="text"],
+.signup-container input[type="email"],
+.signup-container input[type="password"] {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #00c6ff;
+  background-color: transparent;
+  color: #e6e6e6;
+  font-size: 14px;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.signup-container input:focus {
+  box-shadow: 0 0 0 2px #00ddff;
+  border-color: #00ddff;
+  outline: none;
+}
+
+/* Groupe de la case à cocher */
+.checkbox-group {
+  margin-top: 15px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #cccccc;
+}
+
+/* Champ du code d’invitation */
+.invite-code-field {
+  margin-top: 15px;
+}
+
+/* Bouton */
+.signup-button {
+  margin-top: 25px;
+  padding: 12px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.signup-button:hover {
+  background: linear-gradient(to right, #00a9d4, #005dc0);
+  transform: translateY(-2px);
+}
